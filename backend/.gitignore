@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build Output
+dist/
+
+# Generated Outputs & Uploads
+outputs/*
+!outputs/.gitkeep
+
+# Environment Variables
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# System & OS Files
+.DS_Store
+
+!.env.example
